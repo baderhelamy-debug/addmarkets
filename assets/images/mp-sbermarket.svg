@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 24" fill="none">
+  <g transform="translate(0,2)">
+    <circle cx="10" cy="10" r="9.5" fill="#ffffff"/>
+    <path d="M17.2 5.4 A8.5 8.5 0 1 1 14.3 2.7" stroke="#21a038" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+    <path d="M6.2 9.9 L9.4 12.6 L16.2 6.4" stroke="#21a038" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text x="26" y="16.5" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13.5" letter-spacing="0.4">СБЕРМАРКЕТ</text>
+</svg>

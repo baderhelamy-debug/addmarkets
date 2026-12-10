@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.00 -0.00 84.00 101.00" fill="none">
+<g transform="translate(6.000,7.000)">
+<rect width="73.000" height="72.000" fill="#d2e9f4"/>
+</g>
+<g><path fill="rgba(59,114,165,1)" d="M0 0L0 100.832L84 101L84 0.167L0 0ZM73.407 57.343L73.407 77.454L10.607 77.454L10.607 10.695L73.407 10.695L73.407 10.827L73.407 57.343Z"/></g>
+<g transform="translate(10.607,10.695)"><path fill="rgba(92,92,93,1)" d="M62.8 0L0 0L62.8 0.132L62.8 0Z"/></g>
+<g transform="translate(10.607,82.227)">
+<rect width="62.763" height="4.000" fill="#f2f2f2"/>
+</g>
+<g transform="translate(10.607,88.227)">
+<rect width="28.599" height="4.000" fill="#f2f2f2"/>
+</g>
+<g transform="translate(10.676,10.709)"><rect width="62.711" height="66.639" fill="none"/><path fill="rgba(194,194,194,1)" d="M-0.182 0.171L62.529 66.81L62.893 66.468L0.182 -0.171L-0.182 0.171Z"/></g>
+<g transform="translate(73.357,10.863) matrix(0,1,-1,0,0,0)"><rect width="66.485" height="62.681" fill="none"/><path fill="rgba(194,194,194,1)" d="M-0.171 0.182L66.314 62.863L66.657 62.5L0.171 -0.182L-0.171 0.182Z"/></g>
+</svg>
